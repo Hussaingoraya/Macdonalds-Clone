@@ -1,0 +1,81 @@
+.menu-main {
+  display: flex;
+  flex-wrap: wrap; /* allow wrapping on small screens */
+}
+
+.menu-main .menu-links {
+  width: 20%;
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  padding: 10px;
+  cursor: pointer;
+}
+
+.menu-main .menu-links .active {
+  color: #d21920;
+  border-left: 4px solid #d21920;
+}
+
+.menu-links h6:hover {
+  color: #d21920;
+}
+
+.menuItem {
+  padding-left: 20px;
+  width: 80%;
+}
+
+.card {
+  box-shadow: rgba(100, 100, 111, 0.2) 0px 7px 29px 0px;
+  border: none;
+  cursor: pointer;
+}
+
+.card-title {
+  text-align: center;
+}
+
+.card img {
+  object-fit: none; /* so images scale nicely */
+}
+.category-title {
+  font-size: 54px;
+  font-family: "Speedee";
+}
+
+.card a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.card a:hover {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- Responsive styles --- */
+@media (max-width: 992px) {
+  .menu-main {
+    flex-direction: column;
+  }
+  .menu-main .menu-links {
+    width: 100%;
+    display: flex;
+    overflow-x: auto;
+    gap: 15px;
+  }
+  .menuItem {
+    width: 100%;
+    padding-left: 0;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .card img {
+    height: 150px;
+  }
+  .menu-main .menu-links img {
+    width: 60px;
+    height: 60px;
+  }
+}
